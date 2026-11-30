@@ -1,5 +1,5 @@
 <!-- agents:from-facts:start -->
-<!-- authored by agents-md-facts — from your repo's facts, never guessed · re-run to refresh · keep the start/end markers · authored: 2026-11-13T17:16:32.794Z -->
+<!-- authored by agents-md-facts — from your repo's facts, never guessed · re-run to refresh · keep the start/end markers · authored: 2026-11-29T20:06:34.763Z -->
 
 # AGENTS.md — agents-md-facts
 
@@ -7,7 +7,7 @@ Honest to a fault — a minimal AGENTS.md, authored from your repo's facts, neve
 
 TypeScript · CLI · Node.js >=18 · bun package manager · v0.2.2
 
-*Authored: 2026-11-13*
+*Authored: 2026-11-29*
 
 ## Setup & build
 
@@ -46,6 +46,8 @@ bun run lint
 bun test
 # 2 other steps in the file
 ```
+
+Also: `.github/workflows/homebrew.yml` (on push, workflow_dispatch).
 
 ## Where things live
 
